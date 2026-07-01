@@ -1,0 +1,3 @@
+com\ecommerce\apigateway\ApiGatewayApplication.class
+com\ecommerce\apigateway\filter\JwtAuthFilter$Config.class
+com\ecommerce\apigateway\filter\JwtAuthFilter.class

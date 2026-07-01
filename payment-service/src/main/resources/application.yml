@@ -1,0 +1,29 @@
+server:
+  port: 8085
+
+spring:
+  application:
+    name: payment-service
+  datasource:
+    url: jdbc:mysql://${DB_HOST:localhost}:${DB_PORT:3306}/${DB_NAME:payment_db}?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true
+    username: ${DB_USER:root}
+    password: ${DB_PASSWORD:rootpassword}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+
+stripe:
+  secret-key: ${STRIPE_SECRET_KEY:mock_secret_key}
+  webhook-secret: ${STRIPE_WEBHOOK_SECRET:mock_webhook_secret}
+
+payment:
+  simulation-mode: ${PAYMENT_SIMULATION_MODE:true}
+
+services:
+  order:
+    url: ${ORDER_SERVICE_URL:http://localhost:8084}

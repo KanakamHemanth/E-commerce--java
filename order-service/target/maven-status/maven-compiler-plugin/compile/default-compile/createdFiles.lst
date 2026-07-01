@@ -1,0 +1,12 @@
+com\ecommerce\orderservice\dto\ProductDto.class
+com\ecommerce\orderservice\model\Order.class
+com\ecommerce\orderservice\dto\CartDto.class
+com\ecommerce\orderservice\controller\OrderController.class
+com\ecommerce\orderservice\model\OrderItem.class
+com\ecommerce\orderservice\config\WebClientConfig.class
+com\ecommerce\orderservice\dto\OrderRequest.class
+com\ecommerce\orderservice\dto\PaymentIntentResponseDto.class
+com\ecommerce\orderservice\repository\OrderRepository.class
+com\ecommerce\orderservice\dto\CartItemDto.class
+com\ecommerce\orderservice\OrderServiceApplication.class
+com\ecommerce\orderservice\service\OrderService.class

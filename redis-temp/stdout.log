@@ -1,0 +1,46 @@
+[24892] 29 Jun 11:23:33.989 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+[24892] 29 Jun 11:23:33.990 # Redis version=5.0.14.1, bits=64, commit=ec77f72d, modified=0, pid=24892, just started
+[24892] 29 Jun 11:23:33.991 # Warning: no config file specified, using the default config. In order to specify a config file use c:\users\heman\onedrive\desktop\ecommerce-java\redis-temp\redis-server.exe /path/to/redis.conf
+[24892] 29 Jun 11:23:33.995 * Running mode=standalone, port=6379.
+[24892] 29 Jun 11:23:33.996 # Server initialized
+[24892] 29 Jun 11:23:33.996 * DB loaded from disk: 0.000 seconds
+[24892] 29 Jun 11:23:33.996 * Ready to accept connections
+[9176] 29 Jun 11:24:15.775 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+[9176] 29 Jun 11:24:15.775 # Redis version=5.0.14.1, bits=64, commit=ec77f72d, modified=0, pid=9176, just started
+[9176] 29 Jun 11:24:15.775 # Warning: no config file specified, using the default config. In order to specify a config file use c:\users\heman\onedrive\desktop\ecommerce-java\redis-temp\redis-server.exe /path/to/redis.conf
+[9176] 29 Jun 11:24:15.778 * Running mode=standalone, port=6379.
+[9176] 29 Jun 11:24:15.778 # Server initialized
+[9176] 29 Jun 11:24:15.779 * DB loaded from disk: 0.000 seconds
+[9176] 29 Jun 11:24:15.779 * Ready to accept connections
+[24824] 29 Jun 11:25:47.540 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+[24824] 29 Jun 11:25:47.540 # Redis version=5.0.14.1, bits=64, commit=ec77f72d, modified=0, pid=24824, just started
+[24824] 29 Jun 11:25:47.540 # Warning: no config file specified, using the default config. In order to specify a config file use c:\users\heman\onedrive\desktop\ecommerce-java\redis-temp\redis-server.exe /path/to/redis.conf
+[24824] 29 Jun 11:25:47.546 * Running mode=standalone, port=6379.
+[24824] 29 Jun 11:25:47.546 # Server initialized
+[24824] 29 Jun 11:25:47.546 * DB loaded from disk: 0.000 seconds
+[24824] 29 Jun 11:25:47.546 * Ready to accept connections
+[18880] 29 Jun 11:49:10.477 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+[18880] 29 Jun 11:49:10.477 # Redis version=5.0.14.1, bits=64, commit=ec77f72d, modified=0, pid=18880, just started
+[18880] 29 Jun 11:49:10.477 # Warning: no config file specified, using the default config. In order to specify a config file use c:\users\heman\onedrive\desktop\ecommerce-java\redis-temp\redis-server.exe /path/to/redis.conf
+[18880] 29 Jun 11:49:10.482 * Running mode=standalone, port=6379.
+[18880] 29 Jun 11:49:10.482 # Server initialized
+[18880] 29 Jun 11:49:10.483 * DB loaded from disk: 0.000 seconds
+[18880] 29 Jun 11:49:10.483 * Ready to accept connections
+[16956] 29 Jun 11:54:19.761 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+[16956] 29 Jun 11:54:19.761 # Redis version=5.0.14.1, bits=64, commit=ec77f72d, modified=0, pid=16956, just started
+[16956] 29 Jun 11:54:19.761 # Warning: no config file specified, using the default config. In order to specify a config file use c:\users\heman\onedrive\desktop\ecommerce-java\redis-temp\redis-server.exe /path/to/redis.conf
+[16956] 29 Jun 11:54:19.766 * Running mode=standalone, port=6379.
+[16956] 29 Jun 11:54:19.766 # Server initialized
+[16956] 29 Jun 11:54:19.767 * DB loaded from disk: 0.000 seconds
+[16956] 29 Jun 11:54:19.767 * Ready to accept connections
+[8188] 29 Jun 12:18:42.050 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+[8188] 29 Jun 12:18:42.051 # Redis version=5.0.14.1, bits=64, commit=ec77f72d, modified=0, pid=8188, just started
+[8188] 29 Jun 12:18:42.051 # Warning: no config file specified, using the default config. In order to specify a config file use c:\users\heman\onedrive\desktop\ecommerce-java\redis-temp\redis-server.exe /path/to/redis.conf
+[8188] 29 Jun 12:18:42.054 * Running mode=standalone, port=6379.
+[8188] 29 Jun 12:18:42.054 # Server initialized
+[8188] 29 Jun 12:18:42.054 * DB loaded from disk: 0.000 seconds
+[8188] 29 Jun 12:18:42.054 * Ready to accept connections
+[7372] 29 Jun 17:57:00.989 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+[7372] 29 Jun 17:57:00.989 # Redis version=5.0.14.1, bits=64, commit=ec77f72d, modified=0, pid=7372, just started
+[7372] 29 Jun 17:57:00.989 # Warning: no config file specified, using the default config. In order to specify a config file use c:\users\heman\onedrive\desktop\ecommerce-java\redis-temp\redis-server.exe /path/to/redis.conf
+[7372] 29 Jun 17:57:00.994 # Could not create server TCP listening socket *:6379: bind: An operation was attempted on something that is not a socket.

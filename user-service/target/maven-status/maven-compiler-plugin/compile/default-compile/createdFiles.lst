@@ -1,0 +1,9 @@
+com\ecommerce\userservice\dto\RegisterRequest.class
+com\ecommerce\userservice\util\JwtUtil.class
+com\ecommerce\userservice\UserServiceApplication.class
+com\ecommerce\userservice\dto\AuthResponse.class
+com\ecommerce\userservice\dto\LoginRequest.class
+com\ecommerce\userservice\model\User.class
+com\ecommerce\userservice\config\SecurityConfig.class
+com\ecommerce\userservice\repository\UserRepository.class
+com\ecommerce\userservice\controller\AuthController.class
